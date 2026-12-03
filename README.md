@@ -1,6 +1,6 @@
 # Hey, I'm Utsav Yadav 👋
 
-### Python Developer in Progress | BE Information Technology
+### BE Information Technology | Software Development
 
 I enjoy building practical software and solving problems through code. Currently strengthening my foundations in **Python, SQL, backend development, and problem-solving**, while exploring how technology can create useful, reliable products.
 
