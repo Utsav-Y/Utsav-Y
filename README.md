@@ -43,9 +43,6 @@ A 30-day personal finance decision simulator that helps explore spending choices
 ### [ViraCare](https://github.com/Utsav-Y/viracare)
 A role-based quarantine and treatment operations system prototype featuring patient monitoring, clinical workflows, discharge management, and facility analytics.
 
-### [Chat App](https://github.com/Utsav-Y/chat-app)
-A chat application project focused on building real-time communication functionality.
-
 ---
 
 ## 🌱 Current Focus
